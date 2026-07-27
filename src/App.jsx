@@ -27,7 +27,7 @@ const WORK = [
     body:
       'Statement-level fraud detection: a serverless AWS pipeline of SNS, Lambda, ' +
       'Textract, Bedrock, and DynamoDB, with Claude Opus 4.8 citing the transaction ' +
-      'IDs behind every fraud flag. Delivered on AWS×BNZ AI Hackathon 2026.',
+      'IDs behind every fraud flag. Top 8 finalist, AWS×BNZ AI Hackathon 2026.',
     links: [
       { label: 'live', href: 'https://erick-6.github.io/Spottern/' },
       { label: 'repo', href: 'https://github.com/EricK-6/Spottern' },
@@ -121,7 +121,7 @@ export default function App() {
             ))}
           </ul>
           <p className="mt-7 text-neutral-600 dark:text-neutral-400">
-            More on <Ext href={GITHUB}>GitHub</Ext>, including a Social club first website, an Android meal planner and a
+            More on <Ext href={GITHUB}>GitHub</Ext>, including a social club's first website, an Android meal planner and a
             PyQt forecasting desktop app.
           </p>
         </Section>
@@ -129,7 +129,7 @@ export default function App() {
         <Section id="teaching" index="02" title="Teaching the craft">
           <div className="space-y-4 leading-relaxed text-neutral-600 dark:text-neutral-400">
             <p>
-              The constant this year is Teaching. I'm a robotics instructor at ciLab,
+              The constant this year is teaching. I'm a robotics instructor at ciLab,
               coaching school teams for nationwide competitions. Every session is the
               engineering loop in miniature, and watching a team's robot finally complete
               its run beats almost anything else on this page.
@@ -144,7 +144,7 @@ export default function App() {
 
         <Section id="reach" index="03" title="Direct line">
           <p className="leading-relaxed text-neutral-600 dark:text-neutral-400">
-            Email is the direct line to me, and I read every emails. The CVs are live at the top:
+            Email is the direct line to me, and I read every email. The CVs are live at the top:
             swe for software teams, eee for hardware teams.
           </p>
           <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2.5 font-mono text-xs">
