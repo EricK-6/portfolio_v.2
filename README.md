@@ -1,8 +1,10 @@
 # Eric Kim's portfolio, rev 2.0: "the datasheet"
 
-Hey, I'm **Dohyun (Eric) Kim**, a Computer Systems Engineering (Hons) student at the University of Auckland. This is my personal site: the thing I point recruiters at while hunting for internships.
+Hey, I'm **Dohyun (Eric) Kim**, a Computer Systems Engineering (Hons) student at the University of Auckland. This was a July 2026 experiment with a second version of my personal site.
 
-🔗 **Live at [erick-6.github.io/portfolio_v.2](https://erick-6.github.io/portfolio_v.2/)** (new domain TBD; rev 1 stays at [erickk.cloud](https://erickk.cloud/))
+> **Archived.** My current portfolio is [erickk.cloud](https://erickk.cloud/), and its code is in [`edk.portfolio`](https://github.com/EricK-6/edk.portfolio).
+
+This version can still be seen at [erick-6.github.io/portfolio_v.2](https://erick-6.github.io/portfolio_v.2/).
 
 Rev 2.0 is a deliberate about-face from rev 1 (a 3D "space mode" with a boarding-pass hero, terminal dock and command palette; it lives on in its own repo, [`edk.portfolio`](https://github.com/EricK-6/edk.portfolio)). The new site is typography-first and styled like a **component datasheet**, because that's the kind of engineer I am:
 
